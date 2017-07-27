@@ -6,6 +6,6 @@ const fileName = R.compose(
      R.prepend(`${__dirname}/`),
      R.append(".png"),
      R.flatten,
-     R.map(x => R.take(2)(R.shuffle(R.split("", "qwertyuiopasdfghjk"))))
+     R.map(() => R.take(2)(R.shuffle(R.split("", "qwertyuiopasdfghjk"))))
    )(R.range(0,5))
 ```
